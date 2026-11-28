@@ -1,11 +1,12 @@
-Onanefu AI Powered Personal Assistant
-A simple personal assistant for tasks reminder and Notes.
+Onanefu-AI-Powered-Personal-Assistant
+Handles the thinking and grunt work so that you can focus on what matters
 ## Overview
-AI-Powered Personal assistant for tasks reminder and Notes
-Help users track tasks reminder and notes
+Onanefu captures meetings, turn them into them actions and coordinates work across your tools so you can focus on what matters.
+Automatically captures meetings, transcribe them, and turn discussions into clear next steps.
 ##
 Define API endpoint
 Connect API to PostgreSQL
-Test endpoint
+Endpoint test
 Deploy locally
 Review and Polish
+Meeting capture,recording and transcription  via Zoom, Google Meet, and Microsoft Teams
